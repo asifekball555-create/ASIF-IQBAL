@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Md Asif Iqbal</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    color: white;
+    text-align: center;
+}
+
+.container {
+    padding: 20px;
+}
+
+img.profile {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 3px solid white;
+}
+
+.card {
+    background: rgba(255,255,255,0.1);
+    margin: 15px auto;
+    padding: 20px;
+    border-radius: 15px;
+    max-width: 400px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background: #25D366;
+    color: white;
+    cursor: pointer;
+}
+
+input {
+    margin-top: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <img src="profile.jpg" class="profile">
+    <h1>Md Asif Iqbal</h1>
+    <p>Upload Your Photos Easily</p>
+
+    <div class="card">
+        <h2>📤 Upload Photo</h2>
+
+        <form action="upload.php" method="post" enctype="multipart/form-data">
+            <input type="file" name="file">
+            <br><br>
+            <button type="submit">Upload</button>
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
